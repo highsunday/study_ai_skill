@@ -1,0 +1,20 @@
+# 系統檔
+.DS_Store
+
+# 原始 epub（體積大，可從外部重新取得）
+sources/
+
+# 書籍內容與個人學習產物（避免上傳受版權保護或私人閱讀資料）
+books/*/chapters/
+books/*/map.md
+books/*/sessions/
+notes/*/
+
+# 轉換產生的圖片（可從 epub 重新產生）
+books/*/chapters/image/
+books/*/chapters/assets/
+books/*/chapters_original/
+
+# 保留資料夾骨架
+!books/.gitkeep
+!notes/.gitkeep
