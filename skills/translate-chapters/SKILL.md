@@ -1,6 +1,6 @@
 ---
 name: translate-chapters
-description: 把 books/<slug>/chapters/ 的章節原文翻譯成目標語言（預設繁體中文），原地覆蓋、原文備份到 chapters_original/。當 epub 轉出的章節不是使用者的語言（例如英文書）時使用，接在 epub-to-markdown 之後、build-book-map 之前。翻譯由你（執行者）親自完成，一字不漏。
+description: 把 books/{slug}/chapters/ 的章節原文翻譯成目標語言（預設繁體中文），原地覆蓋、原文備份到 chapters_original/。當 epub 轉出的章節不是使用者的語言（例如英文書）時使用，接在 epub-to-markdown 之後、build-book-map 之前。翻譯由你（執行者）親自完成，一字不漏。
 ---
 
 # translate-chapters

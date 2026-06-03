@@ -1,6 +1,6 @@
 ---
 name: epub-to-markdown
-description: 把一本 EPUB 轉成逐章原文 markdown，建立 books/<slug>/chapters/ 與章節索引，並初始化學習進度。當使用者提供 .epub 或說「把這本書轉成 markdown / 開始讀某本書」時使用。這是所有學習流程的第一步。
+description: 把一本 EPUB 轉成逐章原文 markdown，建立 books/{slug}/chapters/ 與章節索引，並初始化學習進度。當使用者提供 .epub 或說「把這本書轉成 markdown / 開始讀某本書」時使用。這是所有學習流程的第一步。
 ---
 
 # epub-to-markdown

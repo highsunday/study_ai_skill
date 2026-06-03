@@ -1,6 +1,6 @@
 ---
 name: build-book-map
-description: 逐章閱讀章節 markdown，為每章產出摘要與概念清單，彙整成書籍地圖（books/<slug>/map.md）。供 study-chapter 做導讀、plan-course 做跨章規畫。接在 epub-to-markdown（與可選的 translate-chapters）之後執行，是所有學習流程共用的「理解底座」。
+description: 逐章閱讀章節 markdown，為每章產出摘要與概念清單，彙整成書籍地圖（books/{slug}/map.md）。供 study-chapter 做導讀、plan-course 做跨章規畫。接在 epub-to-markdown（與可選的 translate-chapters）之後執行，是所有學習流程共用的「理解底座」。
 ---
 
 # build-book-map
